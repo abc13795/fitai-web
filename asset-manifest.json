@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/fitai-web/static/css/main.23409be0.css",
+    "main.js": "/fitai-web/static/js/main.f529ec5b.js",
+    "index.html": "/fitai-web/index.html",
+    "main.23409be0.css.map": "/fitai-web/static/css/main.23409be0.css.map",
+    "main.f529ec5b.js.map": "/fitai-web/static/js/main.f529ec5b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.23409be0.css",
+    "static/js/main.f529ec5b.js"
+  ]
+}
